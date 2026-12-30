@@ -1,4 +1,4 @@
 baseURL = 'https://gmodzelewski.github.io/blog/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = "Georg's OpenShift AppDev Blog"
 theme = 'papermod'
